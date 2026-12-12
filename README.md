@@ -64,5 +64,138 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Rush is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://getrush.ai
+Rush, a platform by Phoenix Horizon, Inc., enables organizations to define, integrate, and govern AI-driven agents. Users can build custom agents, set rules, connect accounts and systems, and monitor execution and costs. The service offers cloud compute hours, pricing tiers, and supports bringing your own AI models such as Claude or ChatGPT.
+
+**Areas:** AI · Platform · Agents · Automation · Cloud
+
+## Rush on APIs.io
+
+Everything profiled for Rush is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/getrush-ai/](https://apis.io/providers/getrush-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Rush API](https://apis.io/apis/getrush-ai/rush-api/) — API for managing agents, projects, and related resources.
+- [Rush API API](https://apis.io/apis/getrush-ai/rush-api-api/) — Rush API API: 58 operations.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Getrush Ai Webhooks](https://apis.io/asyncapis/getrush-ai/getrush-ai-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [BillingUsage](https://apis.io/schemas/getrush-ai/getrush-ai-billing-usage/)
+- [CloudRunSession](https://apis.io/schemas/getrush-ai/getrush-ai-cloud-run-session/)
+- [SavedAgent](https://apis.io/schemas/getrush-ai/getrush-ai-saved-agent/)
+- [SavedAgentUpdate](https://apis.io/schemas/getrush-ai/getrush-ai-saved-agent-update/)
+- [Session](https://apis.io/schemas/getrush-ai/getrush-ai-session/)
+- [SessionCreate](https://apis.io/schemas/getrush-ai/getrush-ai-session-create/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Getrush Ai Context](https://apis.io/jsonld/getrush-ai/getrush-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Rush API Rules](https://apis.io/rules/getrush-ai/getrush-ai-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Rush Authentication](https://apis.io/security/getrush-ai/getrush-ai-authentication/)
+- [Rush Domain Security](https://apis.io/security/getrush-ai/getrush-ai-domain-security/)
+- [Rush Vulnerability Disclosure](https://apis.io/security/getrush-ai/getrush-ai-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Rush Plans Pricing](https://apis.io/plans/getrush-ai/getrush-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://getrush.ai)
+- [Documentation](https://getrush.ai/docs/api/)
+- [Getting started](https://getrush.ai/docs/quickstart)
+- [API reference](https://getrush.ai/docs/)
+- [Pricing](https://getrush.ai/pricing/)
+- [Changelog](https://getrush.ai/changelog/)
+- [Blog](https://getrush.ai/blog/)
+- [Terms of service](https://getrush.ai/legal/terms/)
+- [Privacy policy](https://getrush.ai/legal/privacy/)
+- [GitHub](https://github.com/phnx-labs)
+- [Status](https://getrush.ai/status/)
+
+## API Evangelist rating
+
+**Kin Score 59.1** — strong · rubric 0.30.0 · scored 2026-12-12
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 64.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 40.9 |
+
+**Agent readiness 42.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/getrush-ai/](https://apis.io/providers/getrush-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Rush: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/getrush-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
